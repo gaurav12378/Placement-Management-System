@@ -23,3 +23,4 @@ Resume
 Resume Uploaded: No
 Mock Interview: Not scheduled
 Remarks: None
+Profile photo upload: supported (JPG/PNG, max 2 MB)
