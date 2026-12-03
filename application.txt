@@ -1,1 +1,2 @@
 Application workflow: Apply -> Shortlisted -> Interview -> Selected
+A student may hold at most one offer at a time
