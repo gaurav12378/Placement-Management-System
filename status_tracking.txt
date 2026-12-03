@@ -1,0 +1,1 @@
+Status values: Applied, Shortlisted, Interviewed, Selected, Rejected
