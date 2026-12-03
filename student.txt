@@ -1,0 +1,25 @@
+Student Registration and Profile Module
+=======================================
+Name: Asha Kumar
+Roll No: 21CS045
+Department: CSE
+Batch: 2021-2025
+
+Profile Details
+---------------
+Email: asha@example.com
+Phone: 9000000000
+Skills: Java, Python
+Address: Chennai
+
+Eligibility
+-----------
+CGPA: 8.1
+Backlogs: 0
+Eligibility Status: Pending
+
+Resume
+------
+Resume Uploaded: No
+Mock Interview: Not scheduled
+Remarks: None
