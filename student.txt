@@ -1,6 +1,6 @@
 Student Registration and Profile Module
 =======================================
-Name: Asha Kumar
+Name: Asha R. Kumar
 Roll No: 21CS045
 Department: CSE
 Batch: 2021-2025
@@ -9,7 +9,7 @@ Profile Details
 ---------------
 Email: asha@example.com
 Phone: 9000000000
-Skills: Java, Python
+Skills: Java, Python, SQL
 Address: Chennai
 
 Eligibility
