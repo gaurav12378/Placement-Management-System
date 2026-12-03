@@ -24,4 +24,3 @@ Resume Uploaded: No
 Mock Interview: Not scheduled
 Remarks: None
 Profile photo upload: supported (JPG/PNG, max 2 MB)
-Eligibility rule: CGPA >= 5.0 and up to 5 backlogs allowed
