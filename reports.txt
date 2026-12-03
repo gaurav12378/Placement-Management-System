@@ -1,2 +1,3 @@
 Report: number of students placed per department
 Report: highest and average package (LPA)
+Report: company-wise offers made
