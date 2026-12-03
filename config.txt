@@ -1,0 +1,1 @@
+Max applications per student: 5
