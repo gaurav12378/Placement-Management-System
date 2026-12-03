@@ -1,0 +1,13 @@
+# Logs and temporary files
+*.log
+*.tmp
+
+# Secrets
+.env
+
+# Build output and caches
+build/
+__pycache__/
+
+# Editor settings
+.vscode/
