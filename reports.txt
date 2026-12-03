@@ -1,0 +1,2 @@
+Report: number of students placed per department
+Report: highest and average package (LPA)
