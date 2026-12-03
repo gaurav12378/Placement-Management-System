@@ -1,2 +1,2 @@
 # Placement Management System
-A system to manage college placements: students, companies and applications.
+Modules: Student Registration and Profile Management (Developer 1)
