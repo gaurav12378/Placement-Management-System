@@ -1,1 +1,2 @@
 Company and Job Posting Module: stores company details and job openings.
+Job posting fields: title, package (LPA), location, last date
