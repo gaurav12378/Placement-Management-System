@@ -1,0 +1,1 @@
+Notify students by email when a new job is posted
