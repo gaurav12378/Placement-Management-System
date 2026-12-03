@@ -1,1 +1,2 @@
 Placement Application Module: students apply to jobs; eligibility is checked.
+Application form fix: Roll No field is now mandatory (blank submissions were accepted)
