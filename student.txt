@@ -16,7 +16,7 @@ Eligibility
 -----------
 CGPA: 8.1
 Backlogs: 0
-Eligibility Status: Pending
+Eligibility Status: Eligible (CGPA >= 7.0, no backlogs)
 
 Resume
 ------
