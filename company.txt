@@ -1,0 +1,1 @@
+Company and Job Posting Module: stores company details and job openings.
